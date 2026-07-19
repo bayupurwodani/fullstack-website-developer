@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Javascript - Tipe Data String => Operasi String</title>
+  </head>
+  <body>
+    <h1>Belajar Javascript - Tipe Data String => Operasi String</h1>
+    <p>
+      Operasi String adalah operasi yang dapat dilakukan pada tipe data string,
+      seperti menggabungkan string, mengambil sebagian string, dan lain
+      sebagainya.
+    </p>
+    <h2>1. Menggabungkan String</h2>
+    <p>
+      Kita dapat menggabungkan dua atau lebih string menggunakan operator + atau
+      metode concat().
+    </p>
+    <pre><code>// Menggunakan operator +
+let str1 = "Hello";
+let str2 = "World";
+let str3 = str1 + " " + str2;
+console.log(str3); // Output: Hello World
+// Menggunakan metode concat()
+let str4 = str1.concat(" ", str2);
+console.log(str4); // Output: Hello World
+</code></pre>
+    <h2>2. Mengambil Sebagian String</h2>
+    <p>
+      Kita dapat mengambil sebagian string menggunakan metode substring() atau
+      slice().
+    </p>
+    <pre><code>// Menggunakan metode substring()
+let str = "Hello World";
+let subStr = str.substring(0, 5);
+console.log(subStr); // Output: Hello
+// Menggunakan metode slice()
+let subStr2 = str.slice(6, 11);
+console.log(subStr2); // Output: World
+</code></pre>
+    <h2>3. Mengubah Huruf Besar/Kecil</h2>
+    <p>
+      Kita dapat mengubah huruf besar menjadi kecil atau sebaliknya menggunakan
+      metode toUpperCase() dan toLowerCase().
+    </p>
+    <pre><code>// Menggunakan metode toUpperCase()
+let str = "Hello World";
+console.log(str.toUpperCase()); // Output: HELLO WORLD
+// Menggunakan metode toLowerCase()
+console.log(str.toLowerCase()); // Output: hello world
+</code></pre>
+    <h2>4. Mencari Substring</h2>
+    <p>
+      Kita dapat mencari substring menggunakan metode indexOf() atau includes().
+    </p>
+    <pre><code>// Menggunakan metode indexOf()
+let str = "Hello World";
+console.log(str.indexOf("World")); // Output: 6
+// Menggunakan metode includes()
+console.log(str.includes("World")); // Output: true
+</code></pre>
+    <h2>5. Mengganti Substring</h2>
+    <p>Kita dapat mengganti substring menggunakan metode replace().</p>
+    <pre><code>// Menggunakan metode replace()
+let str = "Hello World";
+let newStr = str.replace("World", "Universe");
+console.log(newStr); // Output: Hello Universe
+</code></pre>
+
+    <script src="script.js"></script>
+  </body>
+</html>

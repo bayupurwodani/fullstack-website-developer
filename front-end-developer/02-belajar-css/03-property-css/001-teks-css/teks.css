@@ -1,0 +1,42 @@
+h1 {
+  color: lightseagreen;
+  text-align: center;
+  text-indent: normal;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+h2 {
+  color: rgb(128, 128, 128);
+  text-align: center;
+  text-indent: normal;
+  text-decoration: none;
+  text-transform: lowercase;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: normal;
+}
+
+a {
+  color: normal;
+  text-align: left;
+  text-indent: normal;
+  text-decoration: none;
+  text-transform: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: normal;
+}
+
+p {
+  color: normal;
+  text-align: justify;
+  text-indent: 25px;
+  text-decoration: none;
+  text-transform: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: normal;
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Website - HTML dan CSS</title>
+  </head>
+  <body>
+    <!-- Sifat sifat disetiap TAG -->
+    <!-- Inline : memperbolehkan tag lain berada di baris yang sama -->
+    <!-- Block : Mengambil satu baris full -->
+    <!-- Tag Header -->
+    <h1>Teks menggunakan tag H1</h1>
+    <h2>Teks menggunakan tag H2</h2>
+    <h3>Teks menggunakan tag H3</h3>
+    <h4>Teks menggunakan tag H4</h4>
+    <h5>Teks menggunakan tag H5</h5>
+    <h6>Teks menggunakan tag H6</h6>
+
+    <!-- Tag Paragaraf -->
+    <p>Ini adalah sebuah paragraf</p>
+
+    <!-- Tag Anchor -->
+    <a href="https://www.youtube.com" target="_blank">Anchor Youtube</a>
+
+    <!-- Tag Image -->
+    <img
+      src="../asset/image/bayupurwodani.png"
+      alt="Profile Bayu Purwodani"
+      width="150px"
+    />
+
+    <!-- Tag Tabel -->
+    <table border="1">
+      <tr>
+        <td>No</td>
+        <td>Nama</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Bayu Purwodani</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Omatsuri Mambo</td>
+      </tr>
+    </table>
+
+    <!-- Tag Formulir -->
+    <form action="">
+      <!-- Tag Input -->
+      <label for="nama">
+        Masukkan Nama : <br />
+        <input
+          type="text"
+          name="nama"
+          id="nama"
+          placeholder="Masukkan nama anda"
+        />
+      </label>
+
+      <br />
+
+      <!-- Tag Select -->
+      <label for="gender">
+        Jenis Kelamin : <br />
+        <select name="gender" id="gender">
+          <option value="laki-laki">Laki-Laki</option>
+          <option value="perempuan">Perempuan</option>
+        </select>
+      </label>
+
+      <br />
+
+      <!-- Tag Input type Checkbox -->
+      <label for="skill">
+        Skill : <br />
+        <input type="checkbox" name="skill" id="html" value="html" />HTML
+        <input type="checkbox" name="skill" id="css" value="css" />CSS
+      </label>
+
+      <br />
+
+      <!-- Tag Text Area -->
+      <label for="">
+        Pesan : <br />
+        <textarea name="pesan" id="pesan" placeholder="Masukkan Pesan Anda">
+        </textarea>
+      </label>
+
+      <br />
+
+      <!-- Tag Input type Submit -->
+      <input type="submit" />
+    </form>
+
+    <br />
+
+    <!-- Tag Pemabgian (DIV) -->
+    <div id="div" class="div">// Block</div>
+    <span> // Inline </span>
+  </body>
+</html>

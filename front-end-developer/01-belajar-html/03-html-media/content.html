@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media HTML</title>
+  </head>
+  <body>
+    <h1>Media HTML : Image, Audio dan Video</h1>
+    <p>
+      Media HTML adalah elemen yang digunakan untuk menampilkan berbagai jenis
+      media seperti gambar, audio, dan video pada halaman web.
+    </p>
+    <h2>HTML : Image</h2>
+    <p>
+      Tag Image digunakan untuk menampilkan gambar pada halaman web. Gambar
+      dapat ditampilkan dengan menggunakan tag <code>&lt;img&gt;</code>.
+    </p>
+    <figure>
+      <picture>
+        <source
+          media="(min-width: 800px)"
+          srcset="Image/Picsart_24-04-25_18-06-31-779.jpg"
+          sizes="600px"
+        />
+        <img
+          src="Image/IMG_20240209_112610_492.jpg"
+          alt="Kucing-Putih"
+          title="Kucing Putih"
+          width="500px"
+        />
+      </picture>
+      <figcaption>Media HTML : Image</figcaption>
+    </figure>
+    <h2>HTML : Audio</h2>
+    <p>
+      Tag Audio digunakan untuk menampilkan audio pada halaman web. Audio dapat
+      ditampilkan dengan menggunakan tag <code>&lt;audio&gt;</code>.
+    </p>
+    <figure>
+      <audio controls loop autoplay muted>
+        <source
+          src="Audio/EMIN ft JONY  Каminh (slowed tiktok remix).mp3"
+          type="Audio/mp3"
+        />
+        <source
+          src="Audio/EMIN ft JONY  Каminh (slowed tiktok remix) - Copy.ogg"
+          type="Audio/ogg"
+        />
+        Browser Anda tidak mendukung elemen audio.
+      </audio>
+      <figcaption>Media HTML : Audio</figcaption>
+    </figure>
+    <h2>HTML : Video</h2>
+    <p>
+      Tag Video digunakan untuk menampilkan video pada halaman web. Video dapat
+      ditampilkan dengan menggunakan tag <code>&lt;video&gt;</code>.
+    </p>
+    <figure>
+      <video
+        controls
+        loop
+        autoplay
+        muted
+        poster="Image/IMG_20240209_112610_492.jpg"
+        width="500px"
+      >
+        <source
+          src="Video/samurai-anime-boy-koi-in-sword-moewalls-com.mp4"
+          type="video/mp4"
+        />
+        <source
+          src="Video/samurai-anime-boy-koi-in-sword-moewalls-com - Copy.webm"
+          type="video/webm"
+        />
+        Browser Anda tidak mendukung elemen video.
+      </video>
+      <figcaption>Media HTML : Video</figcaption>
+    </figure>
+
+    <fieldset>
+      <legend>
+        Mengambil Website menggunakan tag <code>&lt;iframe&gt;</code>
+      </legend>
+      <ifram
+        src="../03-Html Table/table.html"
+        frameborder="1"
+        width="500px"
+        height="500px"
+      ></ifram>
+    </fieldset>
+  </body>
+</html>

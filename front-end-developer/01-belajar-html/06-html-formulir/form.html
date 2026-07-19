@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form HTML</title>
+  </head>
+  <body>
+    <!-- Form Default -->
+    <form action="">
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" /><br />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" /><br />
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" />
+      <br />
+      <label for="laki">Gender:</label>
+      <input type="radio" id="laki" name="gender" value="laki" />
+      <label for="laki">Laki-laki</label>
+      <input type="radio" id="perempuan" name="gender" value="perempuan" />
+      <label for="perempuan">Perempuan</label>
+      <br />
+      <label for="pekerjaan">Pekerjaan:</label>
+      <select name="pekerjaan" id="pekerjaan">
+        <option value="mahasiswa">Mahasiswa</option>
+        <option value="karyawan">Karyawan</option>
+        <option value="pengangguran">Pengangguran</option>
+      </select>
+      <button type="submit">Kirim</button>
+    </form>
+    <!-- End Form Default -->
+
+    <br />
+
+    <!-- Form dengan Table -->
+     <form action="">
+    <table border="0" cellpadding="10" cellspacing="0">
+      <tr>
+        <td>
+          <label for="nama">Nama</label
+        </td>
+        <td>
+          <input type="text" id="nama" name="nama"/>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <label for="password">Password</label
+        </td>
+        <td>
+          <input type="password" id="password" name="password"/>
+      </td>
+      </tr>
+      <tr>
+        <td><label for="laki">Gender</label></td>
+        <td>
+          <input type="radio" id="laki" name="gender" value="laki" />
+          <label for="laki">Laki-laki</label>
+          <input type="radio" id="perempuan" name="gender" value="perempuan" />
+          <label for="perempuan">Perempuan</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="pekerjaan">Pekerjaan</label></td>
+        <td>
+          <select name="pekerjaan" id="pekerjaan">
+            <option value="mahasiswa">Mahasiswa</option>
+            <option value="karyawan">Karyawan</option>
+            <option value="pengangguran">Pengangguran</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2"></td>
+        <td><button type="submit">Kirim</button></td>
+      </tr>
+    </table>
+  </form>
+  <!-- End Form dengan Table -->
+    <br />
+
+    <!-- Form dengan Fieldset -->
+    <h2>Data yang Dikirim:</h2>
+    <form action="">
+      <fieldset>
+        <legend>Data Diri</legend>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+      <tr>
+        <th>Nama</th>
+        <th>Email</th>
+        <th>Password</th>
+        <th>Gender</th>
+        <th>Pekerjaan</th>
+      </tr>
+      <tr>
+        <td>John Doe</td>
+        <td>john@example.com</td>
+        <td>********</td>
+        <td>Laki-laki</td>
+        <td>Karyawan</td>
+      </tr>
+    </table>
+  </fieldset>
+      <button type="submit">Kirim</button>
+  </form>
+    <!-- End Form dengan Fieldset -->
+  </body>
+</html>

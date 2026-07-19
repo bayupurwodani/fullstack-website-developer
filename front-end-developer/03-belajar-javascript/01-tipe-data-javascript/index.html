@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Javascript - Tipe Data</title>
+  </head>
+  <body>
+    <h1>Belajar Javascript - Tipe Data</h1>
+    <p>
+      Tipe data adalah jenis data yang dapat digunakan dalam pemrograman. Dalam
+      JavaScript, terdapat beberapa tipe data yang umum digunakan, seperti
+      string, number, boolean, null, undefined, dan lain sebagainya.
+    </p>
+    <h2>1. Tipe Data String</h2>
+    <p>
+      Tipe data string digunakan untuk menyimpan teks. String dapat dibuat
+      menggunakan tanda kutip tunggal ('), tanda kutip ganda ("), atau tanda
+      backtick (`) untuk template literal.
+    </p>
+    <pre><code>// Contoh tipe data string
+let str1 = "Hello, World!"; // Menggunakan tanda kutip ganda
+let str2 = 'Hello, World!'; // Menggunakan tanda kutip tunggal
+let str3 = `Hello, World!`; // Menggunakan tanda backtick (template literal)
+console.log(str1); // Output: Hello, World!
+console.log(str2); // Output: Hello, World!
+console.log(str3); // Output: Hello, World!
+</code></pre>
+    <p>
+      String juga memiliki banyak metode yang dapat digunakan untuk memanipulasi
+      teks, seperti menggabungkan string, mengambil sebagian string, mengubah
+      huruf besar/kecil, dan lain sebagainya.
+    </p>
+    <h2>2. Tipe Data Number</h2>
+    <p>
+      Tipe data number digunakan untuk menyimpan angka. JavaScript memiliki dua
+      jenis tipe data number, yaitu integer (bilangan bulat) dan float (bilangan
+      desimal).
+    </p>
+    <pre><code>// Contoh tipe data number
+let num1 = 42; // Integer
+let num2 = 3.14; // Float
+console.log(num1); // Output: 42
+console.log(num2); // Output: 3.14
+</code></pre>
+    <p>
+      Tipe data number juga memiliki banyak metode yang dapat digunakan untuk
+      melakukan operasi matematika, seperti penjumlahan, pengurangan, perkalian,
+      pembagian, dan lain sebagainya.
+    </p>
+    <h2>3. Tipe Data Boolean</h2>
+    <p>
+      Tipe data boolean digunakan untuk menyimpan nilai true atau false. Tipe
+      data ini sering digunakan dalam pengkondisian dan perulangan.
+    </p>
+    <pre><code>// Contoh tipe data boolean
+let isTrue = true;  
+let isFalse = false;
+console.log(isTrue); // Output: true  
+console.log(isFalse); // Output: false
+</code></pre>
+    <p>
+      Tipe data boolean juga memiliki banyak metode yang dapat digunakan untuk
+      melakukan operasi logika, seperti AND, OR, NOT, dan lain sebagainya.
+    </p>
+    <h2>4. Tipe Data Null dan Undefined</h2>
+    <p>
+      Tipe data null digunakan untuk menyatakan bahwa suatu variabel tidak
+      memiliki nilai. Sedangkan tipe data undefined digunakan untuk menyatakan
+      bahwa suatu variabel belum didefinisikan atau belum memiliki nilai.
+    </p>
+    <pre><code>// Contoh tipe data null dan undefined
+let nullValue = null; // Tipe data null
+let undefinedValue; // Tipe data undefined
+console.log(nullValue); // Output: null
+console.log(undefinedValue); // Output: undefined
+</code></pre>
+    <p>
+      Tipe data null dan undefined sering digunakan untuk menangani kasus di
+      mana suatu variabel tidak memiliki nilai atau belum didefinisikan.
+    </p>
+    <h2>5. Tipe Data Object</h2>
+    <p>
+      Tipe data object digunakan untuk menyimpan koleksi data yang lebih
+      kompleks, seperti array, fungsi, dan objek itu sendiri. Tipe data ini
+      sangat penting dalam pemrograman JavaScript karena hampir semua hal di
+      JavaScript adalah objek.
+    </p>
+    <pre><code>// Contoh tipe data object
+let obj = {
+  name: "John",
+  age: 30,
+  greet: function() {
+    console.log("Hello, my name is " + this.name);
+  }
+};
+console.log(obj.name); // Output: John
+console.log(obj.age); // Output: 30
+obj.greet(); // Output: Hello, my name is John
+</code></pre>
+    <p>
+      Tipe data object juga memiliki banyak metode yang dapat digunakan untuk
+      memanipulasi data, seperti menambahkan properti baru, menghapus properti,
+      dan lain sebagainya.
+    </p>
+    <script src="script.js"></script>
+  </body>
+</html>
